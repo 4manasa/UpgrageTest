@@ -1,8 +1,7 @@
 // require('lighthouse/lighthouse-core/config/lr-desktop-config.js');
 
 const config = {
-  baseUrl: 'http://localhost:3502/portal',
-  embeddedUrl: 'http://localhost:3502/embedded',
+  baseUrl: 'http://localhost:3502',
   apps: {
     mediaCo: {
       rep: {
@@ -21,6 +20,10 @@ const config = {
     digv2: {
       user: {
         username: 'user.digv2',
+        password: 'pega'
+      },
+      localizedUser: {
+        username: 'localization@DigV2',
         password: 'pega'
       }
     }
@@ -48,5 +51,4 @@ const config = {
   }
 };
 
-// eslint-disable-next-line no-undef
 exports.config = config;
