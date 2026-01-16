@@ -32,7 +32,7 @@ export default function TextInput(props: TextInputProps) {
 
   const pConn = getPConnect();
   const actions = pConn.getActionsApi();
-  const propName = pConn.getStateProps()["value"];
+  const propName = pConn.getStateProps()['value'];
 
   const helperTextToDisplay = validatemessage || helperText;
 
@@ -50,7 +50,7 @@ export default function TextInput(props: TextInputProps) {
   }
 
   if (displayMode === 'STACKED_LARGE_VAL') {
-    return <FieldValueList name={hideLabel ? '' : label} value={value} variant="stacked" />;
+    return <FieldValueList name={hideLabel ? '' : label} value={value} variant='stacked' />;
   }
 
   if (readOnly) {
@@ -74,13 +74,13 @@ export default function TextInput(props: TextInputProps) {
 
   return (
     <div>
-       <div>{label}</div>
-       <TextField
+      <div>{label}</div>
+      <TextField
         fullWidth
         variant={readOnly ? 'standard' : 'outlined'}
         helperText={helperTextToDisplay}
-        placeholder=""
-        size="small"
+        placeholder=''
+        size='small'
         required={required}
         disabled={disabled}
         onChange={handleChange}
@@ -89,8 +89,7 @@ export default function TextInput(props: TextInputProps) {
         label={label}
         value={inputValue}
         InputProps={{ ...readOnlyProp, inputProps: { maxLength, ...testProp } }}
-        />
+      />
     </div>
-   
   );
 }

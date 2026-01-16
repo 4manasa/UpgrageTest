@@ -36,7 +36,7 @@ export default function Currency(props: CurrrencyProps) {
 
   const pConn = getPConnect();
   const actions = pConn.getActionsApi();
-  const propName = pConn.getStateProps()["value"];
+  const propName = pConn.getStateProps()['value'];
   const helperTextToDisplay = validatemessage || helperText;
 
   // console.log(`Currency: label: ${label} value: ${value}`);
@@ -79,10 +79,10 @@ export default function Currency(props: CurrrencyProps) {
   }
 
   if (displayMode === 'STACKED_LARGE_VAL') {
-    return <FieldValueList name={hideLabel ? '' : label} value={formattedValue} variant="stacked" />;
+    return <FieldValueList name={hideLabel ? '' : label} value={formattedValue} variant='stacked' />;
   }
 
-  // eslint-disable-next-line no-unused-vars, @typescript-eslint/no-unused-vars
+  // eslint-disable-next-line @typescript-eslint/no-unused-vars
   function currOnChange(event, inValue) {
     // console.log(`Currency currOnChange inValue: ${inValue}`);
 
@@ -102,8 +102,8 @@ export default function Currency(props: CurrrencyProps) {
       fullWidth
       variant={readOnly ? 'standard' : 'outlined'}
       helperText={helperTextToDisplay}
-      placeholder=""
-      size="small"
+      placeholder=''
+      size='small'
       required={required}
       disabled={disabled}
       onChange={currOnChange}
@@ -111,9 +111,9 @@ export default function Currency(props: CurrrencyProps) {
       error={status === 'error'}
       label={label}
       value={currValue}
-      type="text"
-      outputFormat="number"
-      textAlign="left"
+      type='text'
+      outputFormat='number'
+      textAlign='left'
       InputProps={{ ...readOnlyProp, inputProps: { ...testProp, value: currValue } }}
       currencySymbol={theCurrSym}
       decimalCharacter={theCurrDec}
