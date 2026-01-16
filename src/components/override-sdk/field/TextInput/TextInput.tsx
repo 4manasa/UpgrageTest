@@ -74,7 +74,7 @@ export default function TextInput(props: TextInputProps) {
 
   return (
     <div>
-      <div>{label}</div>
+      <div>{label}Test</div>
       <TextField
         fullWidth
         variant={readOnly ? 'standard' : 'outlined'}
